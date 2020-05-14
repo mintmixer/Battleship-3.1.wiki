@@ -1,4 +1,4 @@
-Here is the list of details of our members.
+
 ## Azeyma Gao
 ID: 101603044
 
