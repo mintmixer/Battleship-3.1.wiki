@@ -2,6 +2,9 @@
 
 Below is a list of assets needed for the battleship game.
 
+## Font
+There are different font files to enrich the visual content of the game.
+
 ## Image
 Background: Background pictures of different stages of the game. <br>
 <br>
@@ -19,8 +22,5 @@ Grids: Grid Images for the player to click on. <br>
 Background: As Background Music. <br>
 <br>
 Clips: Short audio. Each audio corresponds to a specific event. When an event occurs, the corresponding audio clip will play. <br>
-
-## Font
-There are different font files to enrich the visual content of the game.
 
 
