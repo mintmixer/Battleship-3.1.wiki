@@ -2,17 +2,25 @@
 
 Below is a list of assets needed for the battleship game.
 
- <table style="width:100%">
-  <tr><th colspan = "2">Object</th><th>Description</th></tr>
-  <tr><td rowspan="6">Image</td><td>Background</td>
-  <td>Background images for different stages of the game</td></tr>
-  <tr><td>Grids</td><td>Grid Images for the player to click on</td></tr>
-  <tr><td>Ships</td><td>Images representing each class of ships</td></tr>
-  <tr><td>Squares</td><td>Blue or red squares as indication of a shot missed or hit</td></tr>
-  <tr><td>Sprite Sheets</td><td>Provide animated features for the game</td></tr>
-  <tr><td>Icons</td>
-  <td>Small icons to be clicked by players to perform actions (e.g. start the game, pause the game etc.)</td></tr>
-  <tr><td rowspan="2">Audio</td><td>Background</td><td>Background Music for the game</td></tr>
-  <tr><td>Clips</td><td>Short audio clips, play when the player performs an action or an certain event happens(e.g. a ship is hit, the player wins etc.)</td></tr>
-  <tr><td>Font</td><td>Game Font</td><td>Different font files to make the words in the game cooler</td></tr>
-</table> 
+## Image
+Background: Background pictures of different stages of the game. <br>
+<br>
+Ships: To represent ships. <br>
+<br>
+Icons: Each icon as an entrance of a specific event, the user interacts with them by using click the icon. <br>
+<br>
+Squares: A blue square represents hit. A red square represents as missed. <br>
+<br>
+Sprite Sheets: it relates to animated functions and features. <br>
+<br>
+Grids: Grid Images for the player to click on. <br>
+
+## Audio
+Background: As Background Music. <br>
+<br>
+Clips: Short audio. Each audio corresponds to a specific event. When an event occurs, the corresponding audio clip will play. <br>
+
+## Font
+There are different font files to enrich the visual content of the game.
+
+
