@@ -1,11 +1,12 @@
 # Game Screens
 ## Starting screen
-![](https://drive.google.com/file/d/1l73geiKpki3m_fSuXnJ8PpsPTuvlO4dt/preview)
+![starting screen](https://imgur.com/6rXrRAd.png)
 ## Option screen
-
+![option](https://i.imgur.com/0NtDvBZ.png)
 ## In game screen
+![ingame](https://i.imgur.com/i94qm30.png)
 ## End game screen
-
+![Endgame](https://i.imgur.com/aD5W8NH.png)
 # Flow
 1. Players need to select the size of the grids and ships.
 2. Players arrange the ships placement.
